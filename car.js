@@ -1,0 +1,12 @@
+const carName = 'Mercedes';
+alert(carName);
+let maxCarSpeed = '260 km/h';
+maxCarSpeed = '240 km/h';
+maxCarSpeed = '220 km/h';
+alert(maxCarSpeed);
+console.log('У машины изменилась скорость', maxCarSpeed);
+let carOwner = 'Mohmad';
+carOwner = 'Ivan';
+carOwner = 'Alex';
+alert(carOwner);
+console.log('У машины изменился владелец', carOwner);
